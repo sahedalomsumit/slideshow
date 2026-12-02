@@ -1,0 +1,38 @@
+# Android / Gradle generated files
+.gradle/
+.kotlin/
+**/build/
+.cxx/
+.externalNativeBuild/
+.android/
+local.properties
+
+# IDE and local workspace settings
+.idea/
+*.iml
+.vscode/
+
+# Signing secrets (never commit)
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Generated installables and captures
+*.apk
+*.aab
+*.apks
+*.idsig
+*.exe
+shots/
+
+# Logs and OS metadata
+*.log
+hs_err_pid*
+replay_pid*
+.DS_Store
+Thumbs.db
+
+# Keep the Gradle wrapper JAR tracked.
+!gradle/wrapper/gradle-wrapper.jar

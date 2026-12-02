@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Slideshow" parent="Theme.Slideshow.Base">
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash</item>
+        <item name="android:windowSplashScreenBackground">@color/background</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@android:color/transparent</item>
+    </style>
+</resources>

@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Slideshow</string>
+    <string name="home_title">Home wallpapers</string>
+    <string name="home_subtitle">A fresh photo every time you unlock your phone.</string>
+
+    <string name="hero_eyebrow">HOME SCREEN SLIDESHOW</string>
+    <string name="hero_title">A new view,\nevery unlock.</string>
+    <string name="hero_body">Choose up to 30 photos. Each unlock brings a different one to your home screen. Everything stays on this device.</string>
+    <string name="choose_photos">Choose photos</string>
+    <plurals name="photos_ready">
+        <item quantity="one">1 photo in rotation</item>
+        <item quantity="other">%1$d photos in rotation</item>
+    </plurals>
+
+    <string name="your_photos">Your photos</string>
+    <string name="photo_count">%1$d / %2$d</string>
+    <string name="add_photos">Add</string>
+    <string name="choose_folder">Choose folder</string>
+    <string name="no_photos">No photos yet</string>
+    <string name="no_photos_body">Pick up to 30 favorites from your gallery or a folder.\nThey never leave this device.</string>
+    <string name="set_wallpaper">Set as wallpaper</string>
+    <string name="update_hint">Photos update automatically when you unlock.</string>
+
+    <string name="live">LIVE</string>
+    <string name="live_title">Slideshow is live</string>
+    <string name="live_detail">Changes every time you unlock your phone.</string>
+    <string name="live_empty_detail">Add photos to start the rotation.</string>
+    <string name="more_apps">More apps by Sahed</string>
+    <string name="more_apps_url">https://play.google.com/store/apps/dev?id=7428141351679449484</string>
+
+    <string name="photo_desc">Photo %1$d of %2$d</string>
+    <string name="remove_photo">Remove photo %1$d</string>
+    <string name="removed_photo">Photo removed</string>
+    <string name="undo">Undo</string>
+    <string name="limit_notice">You can use up to 30 photos.</string>
+    <string name="no_gallery">No photo picker found on this device.</string>
+    <string name="no_folder_picker">No folder picker found on this device.</string>
+    <string name="folder_empty">That folder has no photos.</string>
+    <string name="remove_all">Remove all</string>
+    <string name="remove_all_title">Remove all photos?</string>
+    <string name="remove_all_message">This removes all %1$d photos from your slideshow. You can undo right after.</string>
+    <string name="all_photos_removed">All photos removed</string>
+    <string name="cancel">Cancel</string>
+    <string name="wallpaper_unavailable">Could not open wallpaper settings on this device.</string>
+    <string name="no_browser">No browser found on this device.</string>
+    <string name="import_failed">Some photos could not be added. Try a different image.</string>
+    <string name="loading_photos">Adding photos</string>
+    <string name="wallpaper_set">Slideshow is live. Unlock your phone to see the next photo.</string>
+    <string name="wallpaper_description">Rotates your favorite photos on the home screen every time you unlock the phone.</string>
+
+    <plurals name="photos_added">
+        <item quantity="one">%1$d photo added</item>
+        <item quantity="other">%1$d photos added</item>
+    </plurals>
+
+    <string name="built_with">Built with</string>
+    <string name="by">by</string>
+    <string name="author">Sahed</string>
+    <string name="author_website">Sahed — visit developer website</string>
+    <string name="footer_version">Version %1$s</string>
+    <string name="footer_copyright">© %1$d Sahed Alom Sumit</string>
+</resources>
